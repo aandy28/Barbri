@@ -1,0 +1,35 @@
+/* Look: briefs on white paper, tied with the pink tape that solicitors use. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1016);--ink:light-dark(#221019,#fbeef4);--soft:light-dark(#6d4a5b,#cfa9bb);--tape:light-dark(#e0457f,#e0457f);--wash:light-dark(#fde6ef,#331826);--paper:light-dark(#fff,#24141d);--line:light-dark(#e9bfd0,#5a2f43);--btn:light-dark(#8f1247,#ff9dc1);--btnink:light-dark(#fff,#2a0817);--ok:light-dark(#0b6b57,#74dcc2);--okbg:light-dark(#dcf5ee,#11352d);--no:light-dark(#a3261b,#ffaa9f);--nobg:light-dark(#fde8e5,#431b17)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:28px}h3{font-size:21px}
+p{margin:0;max-width:68ch}a{color:var(--btn)}small,.small{font-size:14px;color:var(--soft)}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+.hero{background:var(--wash)}.stack{display:grid;gap:16px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,.b{font:600 16px/1.2 "Public Sans",system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:6px;border:1.5px solid var(--btn);background:transparent;color:var(--btn);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.p,.b.p{background:var(--btn);color:var(--btnink)}button[aria-pressed=true]{background:var(--btn);color:var(--btnink)}
+button:disabled{cursor:default}:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+.briefs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:26px}
+.brief{position:relative;background:var(--paper);border:1px solid var(--line);box-shadow:5px 6px 0 var(--line);display:flex;flex-direction:column}
+.brief header{padding:20px 20px 14px}.tape{height:16px;background:var(--tape);position:relative;margin:12px 0 16px}
+.tape svg{position:absolute;right:26px;top:-23px;width:88px;height:64px}
+.brief ul{list-style:none;margin:0;padding:0 20px;flex:1}.brief li+li{border-top:1px solid var(--line)}
+.brief li a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0;color:inherit;text-decoration:none;font-weight:600}
+.brief li a:hover{color:var(--btn)}.brief li a span{font-weight:400;font-size:14px;color:var(--soft);white-space:nowrap}
+.bar{grid-column:1/-1;height:5px;background:var(--wash)}.bar i{display:block;height:100%;background:var(--tape)}
+.brief footer{padding:14px 20px 20px}
+.card{background:var(--paper);border:1px solid var(--line);box-shadow:5px 6px 0 var(--line);padding:clamp(20px,4vw,36px);width:100%;max-width:760px}
+button.flip{display:grid;align-content:center;gap:16px;min-height:270px;text-align:left;color:var(--ink);border-radius:0;font-weight:400;font-size:18px;line-height:1.5}
+.flip b{font:700 24px/1.25 "Zilla Slab",Georgia,serif}.flip hr{border:0;height:6px;background:var(--tape);width:100%;margin:0}
+.q{font-size:18px;margin-bottom:18px}.opts{display:grid;gap:10px}
+.opts button{width:100%;color:var(--ink);border-color:var(--line);font-weight:400;line-height:1.4;text-align:left;gap:12px;align-items:flex-start;padding:12px 14px}
+.opts button b{color:var(--btn)}.opts button:not(:disabled):hover{border-color:var(--btn)}
+.opts .sel{border-color:var(--btn);background:var(--wash)}.opts .ok{background:var(--okbg);border-color:var(--ok)}.opts .no{background:var(--nobg);border-color:var(--no)}
+.opts em{display:block;font-style:normal;font-weight:600;font-size:14px;margin-top:4px}.ok em{color:var(--ok)}.no em{color:var(--no)}
+.why{margin-top:18px;padding-top:16px;border-top:6px solid var(--tape)}
+.nums{display:flex;flex-wrap:wrap;gap:12px 40px}.nums div{font-size:15px;color:var(--soft)}.nums b{display:block;font:700 34px/1.1 "Zilla Slab",serif;color:var(--ink)}
+details{border-top:1px solid var(--line);padding:14px 0;max-width:820px}summary{cursor:pointer;font-weight:600;min-height:28px}details p{margin-top:8px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding:10px max(5vw,16px);border-bottom:6px solid var(--tape)}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}nav a:first-child{font:700 20px "Zilla Slab",serif;margin-right:auto}
+@media(prefers-reduced-motion:no-preference){.flip hr{animation:t .25s}@keyframes t{from{transform:scaleX(0)}}}
